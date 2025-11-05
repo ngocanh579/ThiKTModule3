@@ -1,13 +1,8 @@
-<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
-<!DOCTYPE html>
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
-<head>
-    <title>JSP - Hello World</title>
-</head>
+<head><title>Trang chủ</title></head>
 <body>
-<h1><%= "Hello World!" %>
-</h1>
-<br/>
-<a href="hello-servlet">Hello Servlet</a>
+<h1>Chào mừng đến với ứng dụng Thuê Trọ</h1>
+<a href="${pageContext.request.contextPath}/thue-tro">Danh sách thuê trọ</a>
 </body>
 </html>
